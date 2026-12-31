@@ -1,0 +1,6 @@
+{
+  "name": "Innovation Radar",
+  "description": "Automated multi-industry innovation discovery, HTML newsletter generator, and Gmail SMTP distributor with downloadable Python Streamlit source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
